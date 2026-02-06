@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "audiences",
+  "info": {
+    "singularName": "audience",
+    "pluralName": "audiences",
+    "displayName": "Audience"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Name": {
+      "type": "string",
+      "required": true
+    },
+    "Phone": {
+      "type": "string",
+      "minLength": 5,
+      "required": true
+    },
+    "Service": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "Custom Software Development",
+        "E-Commerce Solutions",
+        "Aura CRM",
+        "Web Applications",
+        "Support & Maintenance",
+        "Other"
+      ]
+    },
+    "Details": {
+      "type": "text",
+      "required": true
+    }
+  }
+}
